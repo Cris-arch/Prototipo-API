@@ -1,0 +1,170 @@
+*{
+    box-sizing: border-box;
+    padding:0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header{
+    color: white;
+    background-color: black;
+    padding:13px;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+
+}
+.buscador{
+    /* border:2px solid blue; */
+    margin-top: 0%;
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-items: center;
+    
+    align-items: center;
+    padding:20px 150px;
+    /* border:2px solid black; */
+}
+.buscador input{
+    width: 90%;
+    padding:12px;
+    text-align: center;
+}
+.buscar_categoria{
+    background-color: rgb(102, 100, 100);
+    color: white;
+    padding:10px;
+    cursor: pointer;
+}
+
+.option{
+    text-transform: capitalize;
+   background-color: black;
+
+
+    
+}
+
+.main{
+    padding:20px;
+    padding-left:8%;
+    background-color: gainsboro;
+  
+    display: flex;
+    gap:25px;
+    flex-wrap: wrap;
+    
+}
+.container{
+    /* border: 2px solid black; */
+    box-shadow: 0 5px 10px grey;
+    width: 30%;
+    display: grid;
+    transition: all 0.5s;
+    justify-items: center;
+    background-color: white;
+    
+}
+.container .title{
+    color: white;
+    background-color: rgb(68, 68, 68);
+    width: 100%;
+    text-align: center;
+    padding-left: 5%;
+    height: 50px;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    font-size: 13px;
+    
+}
+.container .description{
+    text-align: justify;
+    margin: 13px;
+    height: 348px;
+    /* border:2px solid black; */
+}
+.container_img{
+    /* border:2px solid black; */
+    width: 80%;
+    margin: 7%;
+}
+.container img{
+    width: 90%;
+    height: 293px;
+    margin: auto;
+}
+.container .category{
+    font-weight: bold;
+    background-color: black;
+    color: white;
+    width: 100%;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    padding:4px;
+    text-transform: capitalize;
+
+}
+.container .price{
+    font-weight: bold;
+    background-color: black;
+    color: aqua;
+    width: 100%;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    padding:10px;
+}
+
+@media(max-width:828px){
+    .header{
+        padding: 10px;
+    }
+    .header h1{
+        text-align: center;
+        font-size: 12px;
+    }
+    .buscador{
+        padding: 18px;
+        gap:10px;
+    }
+    .buscador input{
+        width: 100%;
+    }
+    .main{
+        
+        display: grid;
+        padding: 10px;
+    }
+    .container{
+        width: 100%;
+    }
+    .container .description{
+        font-size: 12px;
+    }
+    
+    .container_img img{
+        width: 100%;
+    }
+}
+
+
+@media(min-width:829px) and (max-width:1306px){
+  
+   .container{
+    width: 100%;
+    margin-right: 8%;
+   }
+   .container_img{
+        /* border: 2px solid black; */
+        height: 500px;
+      
+   }
+   .container_img img{
+    height: 100%;
+    width: 100%;
+   
+   }
+   
+}
